@@ -1,0 +1,19 @@
+{
+  "name": "J.A.R.V.I.S. Stark Edition",
+  "short_name": "J.A.R.V.I.S.",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#030914",
+  "theme_color": "#030914",
+  "description": "Assistente personale J.A.R.V.I.S. con fotocamera, Spotify embed e preparazione email.",
+  "icons": [
+    {
+      "src": "./jarvis-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
